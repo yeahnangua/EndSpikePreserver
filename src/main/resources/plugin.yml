@@ -1,0 +1,18 @@
+name: EndSpikePreserver
+version: ${project.version}
+main: pers.xanadu.endspikepreserver.EndSpikePreserver
+api-version: 1.16
+description: Preserve custom end spikes from Terra packs when respawning the Ender Dragon
+author: xanadu
+softdepend: [WorldEdit]
+
+commands:
+  esp:
+    description: EndSpikePreserver main command
+    usage: /esp <save|restore|clear|reload|status> [world]
+    permission: endspikepreserver.admin
+
+permissions:
+  endspikepreserver.admin:
+    description: Access to all EndSpikePreserver commands
+    default: op

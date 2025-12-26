@@ -1,0 +1,33 @@
+# EndSpikePreserver Configuration
+# This plugin preserves custom End spikes (from Terra packs like ReimagEND)
+# when the Ender Dragon is respawned by players.
+
+# List of End worlds to manage
+# The plugin will only operate in these worlds
+enabled-worlds:
+  - world_the_end
+
+# Save region settings
+# Defines the area around the exit portal to save/restore
+save-region:
+  # Horizontal radius from the portal center (blocks)
+  # Increase this if your Terra pack has structures far from the center
+  radius: 80
+  # Minimum Y level to save
+  min-y: 0
+  # Maximum Y level to save
+  max-y: 128
+
+# Delay before restoring structure after dragon respawn (in ticks)
+# This gives time for vanilla spikes to fully generate before we replace them
+# 200 ticks = 10 seconds (recommended)
+# Increase if you notice incomplete vanilla spikes not being cleared
+restore-delay: 200
+
+# Automatically save the structure when the first dragon spawns
+# If true: Structure is saved automatically when first dragon spawns (recommended)
+# If false: You must manually save with /esp save
+auto-save-on-first-kill: true
+
+# Debug mode - shows additional logging information
+debug: false
